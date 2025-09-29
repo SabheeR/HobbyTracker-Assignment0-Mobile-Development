@@ -1,17 +1,13 @@
-//
-//  HobbyTrackerApp.swift
-//  HobbyTracker
-//
-//  Created by Sabhee Rehman on 9/27/25.
-//
-
 import SwiftUI
 
 @main
 struct HobbyTrackerApp: App {
+    @StateObject private var store = HobbyStore()
+
     var body: some Scene {
         WindowGroup {
             ContentView()
+                .environmentObject(store)
         }
     }
 }
